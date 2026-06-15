@@ -1,0 +1,502 @@
+; FBX 6.1.0 project file
+; ----------------------------------------------------
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1003
+	FBXVersion: 6100
+	CurrentCameraResolution:  {
+		CameraName: "Producer Perspective"
+		CameraResolutionMode: "Fixed Resolution"
+		CameraResolutionW: 960
+		CameraResolutionH: 540
+	}
+	CreationTimeStamp:  {
+		Version: 1000
+		Year: 2026
+		Month: 6
+		Day: 14
+		Hour: 14
+		Minute: 20
+		Second: 37
+		Millisecond: 218
+	}
+	Creator: "FBX SDK/FBX Plugins version 2020.3.9"
+}
+
+; Document Description
+;------------------------------------------------------------------
+
+Document:  {
+	Name: ""
+}
+
+; Document References
+;------------------------------------------------------------------
+
+References:  {
+}
+
+; Object definitions
+;------------------------------------------------------------------
+
+Definitions:  {
+	Version: 100
+	Count: 6
+	ObjectType: "Model" {
+		Count: 1
+	}
+	ObjectType: "Material" {
+		Count: 1
+	}
+	ObjectType: "Texture" {
+		Count: 1
+	}
+	ObjectType: "Video" {
+		Count: 1
+	}
+	ObjectType: "SceneInfo" {
+		Count: 1
+	}
+	ObjectType: "GlobalSettings" {
+		Count: 1
+	}
+}
+
+; Object properties
+;------------------------------------------------------------------
+
+Objects:  {
+	Model: "Model::Door_right", "Mesh" {
+		Version: 232
+		Properties60:  {
+			Property: "QuaternionInterpolate", "enum", "",0
+			Property: "RotationOffset", "Vector3D", "",0,0,0
+			Property: "RotationPivot", "Vector3D", "",0,0,0
+			Property: "ScalingOffset", "Vector3D", "",0,0,0
+			Property: "ScalingPivot", "Vector3D", "",0,0,0
+			Property: "TranslationActive", "bool", "",0
+			Property: "TranslationMin", "Vector3D", "",0,0,0
+			Property: "TranslationMax", "Vector3D", "",0,0,0
+			Property: "TranslationMinX", "bool", "",0
+			Property: "TranslationMinY", "bool", "",0
+			Property: "TranslationMinZ", "bool", "",0
+			Property: "TranslationMaxX", "bool", "",0
+			Property: "TranslationMaxY", "bool", "",0
+			Property: "TranslationMaxZ", "bool", "",0
+			Property: "RotationOrder", "enum", "",0
+			Property: "RotationSpaceForLimitOnly", "bool", "",0
+			Property: "RotationStiffnessX", "double", "",0
+			Property: "RotationStiffnessY", "double", "",0
+			Property: "RotationStiffnessZ", "double", "",0
+			Property: "AxisLen", "double", "",10
+			Property: "PreRotation", "Vector3D", "",0,0,0
+			Property: "PostRotation", "Vector3D", "",0,0,0
+			Property: "RotationActive", "bool", "",1
+			Property: "RotationMin", "Vector3D", "",0,0,0
+			Property: "RotationMax", "Vector3D", "",0,0,0
+			Property: "RotationMinX", "bool", "",0
+			Property: "RotationMinY", "bool", "",0
+			Property: "RotationMinZ", "bool", "",0
+			Property: "RotationMaxX", "bool", "",0
+			Property: "RotationMaxY", "bool", "",0
+			Property: "RotationMaxZ", "bool", "",0
+			Property: "InheritType", "enum", "",1
+			Property: "ScalingActive", "bool", "",0
+			Property: "ScalingMin", "Vector3D", "",0,0,0
+			Property: "ScalingMax", "Vector3D", "",0,0,0
+			Property: "ScalingMinX", "bool", "",0
+			Property: "ScalingMinY", "bool", "",0
+			Property: "ScalingMinZ", "bool", "",0
+			Property: "ScalingMaxX", "bool", "",0
+			Property: "ScalingMaxY", "bool", "",0
+			Property: "ScalingMaxZ", "bool", "",0
+			Property: "GeometricTranslation", "Vector3D", "",0,0,0
+			Property: "GeometricRotation", "Vector3D", "",0,0,0
+			Property: "GeometricScaling", "Vector3D", "",1,1,1
+			Property: "MinDampRangeX", "double", "",0
+			Property: "MinDampRangeY", "double", "",0
+			Property: "MinDampRangeZ", "double", "",0
+			Property: "MaxDampRangeX", "double", "",0
+			Property: "MaxDampRangeY", "double", "",0
+			Property: "MaxDampRangeZ", "double", "",0
+			Property: "MinDampStrengthX", "double", "",0
+			Property: "MinDampStrengthY", "double", "",0
+			Property: "MinDampStrengthZ", "double", "",0
+			Property: "MaxDampStrengthX", "double", "",0
+			Property: "MaxDampStrengthY", "double", "",0
+			Property: "MaxDampStrengthZ", "double", "",0
+			Property: "PreferedAngleX", "double", "",0
+			Property: "PreferedAngleY", "double", "",0
+			Property: "PreferedAngleZ", "double", "",0
+			Property: "LookAtProperty", "object", ""
+			Property: "UpVectorProperty", "object", ""
+			Property: "Show", "bool", "",1
+			Property: "NegativePercentShapeSupport", "bool", "",1
+			Property: "DefaultAttributeIndex", "int", "",0
+			Property: "Freeze", "bool", "",0
+			Property: "LODBox", "bool", "",0
+			Property: "Lcl Translation", "Lcl Translation", "A",0.997823570860996,1.51284621876658,0.000266599655151367
+			Property: "Lcl Rotation", "Lcl Rotation", "A",0,0,0
+			Property: "Lcl Scaling", "Lcl Scaling", "A",0.03,0.03,0.001
+			Property: "Visibility", "Visibility", "A",1
+			Property: "currentUVSet", "KString", "U", "map1"
+			Property: "Color", "ColorRGB", "N",0.8,0.8,0.8
+			Property: "BBoxMin", "Vector3D", "N",0,0,0
+			Property: "BBoxMax", "Vector3D", "N",0,0,0
+			Property: "Primary Visibility", "bool", "N",1
+			Property: "Casts Shadows", "bool", "N",1
+			Property: "Receive Shadows", "bool", "N",1
+		}
+		MultiLayer: 0
+		MultiTake: 0
+		Shading: T
+		Culling: "CullingOff"
+		Vertices: -57.9628677368164,-50,144.7333984375,-57.9628677368164,48.9019317626953,144.7333984375,-57.9628677368164,48.9019317626953
+        ,0,-57.9628677368164,-50,0,-57.9628677368164,-16.6667022705078,144.7333984375,-57.9628677368164,-16.6666946411133
+        ,0,-57.9628677368164,16.6666564941406,144.7333984375,-57.9628677368164,16.6666564941406,0,-51.6523818969727,-50,144.7333984375
+        ,-51.6523818969727,-16.6667022705078,144.7333984375,-51.6523818969727,16.6666564941406,144.7333984375,-51.6523818969727
+        ,55.6860733032227,144.7333984375,-51.6523818969727,55.6860733032227,0,-51.6523818969727,16.6666564941406,0,-51.6523818969727
+        ,-16.6666946411133,0,-51.6523818969727,-50,0,-36.8375625610352,-50,144.7333984375,-36.8375625610352,-16.6667022705078
+        ,144.7333984375,-36.8375625610352,16.6666564941406,144.7333984375,-36.8375625610352,66.5406646728516,144.7333984375
+        ,-36.8375625610352,66.5406646728516,0,-36.8375625610352,16.6666564941406,0,-36.8375625610352,-16.6666946411133,0,-36.8375625610352
+        ,-50,0,-22.0227546691895,-50,144.7333984375,-22.0227546691895,-16.6667022705078,144.7333984375,-22.0227546691895,16.6666564941406
+        ,144.7333984375,-22.0227546691895,74.8376846313477,144.73388671875,-22.0227546691895,74.8376846313477,0.00048828125
+        ,-22.0227546691895,16.6666564941406,0,-22.0227546691895,-16.6666946411133,0,-22.0227546691895,-50,0,-7.20790481567383
+        ,-50,144.7333984375,-7.20790481567383,-16.6667022705078,144.7333984375,-7.20790481567383,16.6666564941406,144.7333984375
+        ,-7.20790481567383,79.5906982421875,144.7333984375,-7.20790481567383,79.5906982421875,0,-7.20790481567383,16.6666564941406
+        ,0,-7.20790481567383,-16.6666946411133,0,-7.20790481567383,-50,0,0.199497222900391,-16.6667022705078,144.7333984375
+        ,0.199497222900391,-50,144.7333984375,0.199497222900391,-50,0,0.199497222900391,-16.6666946411133,0,0.199497222900391
+        ,16.6666564941406,0,0.199497222900391,80.8447723388672,0,0.199497222900391,80.8447723388672,144.7333984375,0.199497222900391
+        ,16.6666564941406,144.7333984375
+		PolygonVertexIndex: 0,8,9,-5,1,11,12,-3,5,14,15,-4,3,15,8,-1,3,0,4,-6,5,4,6,-8,7,13,14,-6,4,9,10,-7,7,6,1,-3,2,12,13,-8,6,10,11,-2,9,8
+        ,16,-18,10,9,17,-19,11,10,18,-20,12,11,19,-21,13,12,20,-22,14,13,21,-23,15,14,22,-24,8,15,23,-17,17,16,24,-26,18,17
+        ,25,-27,19,18,26,-28,20,19,27,-29,21,20,28,-30,22,21,29,-31,23,22,30,-32,16,23,31,-25,25,24,32,-34,26,25,33,-35,27
+        ,26,34,-36,28,27,35,-37,29,28,36,-38,30,29,37,-39,31,30,38,-40,24,31,39,-33,33,32,41,-41,32,39,42,-42,39,38,43,-43
+        ,38,37,44,-44,37,36,45,-45,36,35,46,-46,35,34,47,-47,34,33,40,-48,43,44,47,-41,45,46,47,-45,41,42,43,-41
+		Edges: 0,4,6,10,3,7,35,15,21,11,18,8,33,23,22,24,45,2,30,55,59,63,67,71,1,29,41,5,37,25,9,13,77,47,51,87,91,95,99,103,46
+        ,50,54,58,62,66,70,74,109,79,83,119,123,127,131,135,78,82,86,90,94,98,102,106,141,111,115,161,157,153,149,145,110
+        ,114,118,122,126,130,134,138,143,165,142,146,150,154,158,162,166,170,173,175
+		GeometryVersion: 124
+		LayerElementNormal: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			Normals: 0,0,1,0,0,1,0,0,1,0,0,1,-0.732205152511597,0.681084215641022,0,-0.640919804573059,0.767607748508453,0,-0.640919804573059
+             ,0.767607748508453,0,-0.732205152511597,0.681084215641022,0,0,0,-0.999999940395355,0,0,-1,0,0,-1,0,0,-1,0,-1
+             ,0,0,-1,0,0,-1,0,0,-1,0,-0.999999940395355,0,0,-0.999999940395355,0,0,-0.999999940395355,0,0,-0.999999940395355
+             ,0,0,-0.999999940395355,0,0,-0.999999940395355,0,0,-1,0,0,-1,0,0,0,0,-0.999999940395355,0,0,-1,0,0,-1,0,0,-0.999999940395355
+             ,0,0,1,0,0,1,2.30687945190766e-07,0,1,1.12203281332768e-06,0,1,-1,0,0,-1,0,0,-1,0,0,-1,0,0,0,0,-1,0,0,-0.999999940395355
+             ,0,0,-1,0,0,-0.999999940395355,1.12203281332768e-06,0,1,2.30687945190766e-07,0,1,5.98496967540996e-08,0,0.999999940395355
+             ,2.17181991502002e-06,0,1,0,0,1,0,0,1,0,0,1,0,0,1,2.30687945190766e-07,0,1,0,0,1,0,0,1,-5.03957198816352e-06
+             ,-1.47842138176202e-06,1,5.98496967540996e-08,0,0.999999940395355,2.30687945190766e-07,0,1,-5.03957198816352e-06
+             ,-1.47842138176202e-06,1,-1.11754025056143e-05,-3.29636509377451e-06,1,-0.640919804573059,0.767607748508453,0
+             ,-0.640919804573059,0.767607748508453,0,-0.542841136455536,0.839835345745087,0,-0.542842090129852,0.839834690093994
+             ,0,0,0,-1,0,0,-0.999999940395355,1.10972023321665e-05,3.29636509377451e-06,-1,4.97710152558284e-06,1.47842138176202e-06
+             ,-0.999999940395355,0,0,-1,0,0,-1,4.97710152558284e-06,1.47842138176202e-06,-0.999999940395355,0,0,-1,0,0,-1
+             ,0,0,-1,0,0,-1,0,0,-1,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,0,1,0,0,1,0,0,1,0,0,1,-5.03957198816352e-06,-1.47842138176202e-06
+             ,1,0,0,1,0,0,1,1.29572242713039e-06,-2.69416204901063e-06,1,-1.11754025056143e-05,-3.29636509377451e-06,1,-5.03957198816352e-06
+             ,-1.47842138176202e-06,1,1.29572242713039e-06,-2.69416204901063e-06,1,6.53242568660062e-06,-4.19517346017528e-06
+             ,1,-0.542842090129852,0.839834690093994,0,-0.542841136455536,0.839835345745087,0,-0.403074651956558,0.915167093276978
+             ,0,-0.403074502944946,0.915167093276978,0,4.97710152558284e-06,1.47842138176202e-06,-0.999999940395355,1.10972023321665e-05
+             ,3.29636509377451e-06,-1,-6.30514932709048e-06,4.19517346017528e-06,-1,-1.1866125078086e-06,2.69416204901063e-06
+             ,-1,0,0,-1,4.97710152558284e-06,1.47842138176202e-06,-0.999999940395355,-1.1866125078086e-06,2.69416204901063e-06
+             ,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,-1,0,0,-1,0,0,-0.999999940395355,0,0,-0.999999940395355,0,0,0,1,0,0
+             ,1,0,0,1,0,0,1,1.29572242713039e-06,-2.69416204901063e-06,1,0,0,1,0,0,1,7.23682114767144e-06,-1.71539863913495e-06
+             ,0.999999940395355,6.53242568660062e-06,-4.19517346017528e-06,1,1.29572242713039e-06,-2.69416204901063e-06,1
+             ,7.23682114767144e-06,-1.71539863913495e-06,0.999999940395355,9.76279989117756e-06,-2.33899754675804e-06,1,-0.403074502944946
+             ,0.915167093276978,0,-0.403074651956558,0.915167093276978,0,-0.260953068733215,0.965351462364197,0,-0.26095187664032
+             ,0.965351819992065,0,-1.1866125078086e-06,2.69416204901063e-06,-1,-6.30514932709048e-06,4.19517346017528e-06
+             ,-1,-9.93457160802791e-06,2.33899754675804e-06,-1,-7.28592203813605e-06,1.71539898019546e-06,-1,0,0,-1,-1.1866125078086e-06
+             ,2.69416204901063e-06,-1,-7.28592203813605e-06,1.71539898019546e-06,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,-0.999999940395355
+             ,0,0,-0.999999940395355,0,0,-1,0,0,-1,0,0,0,1,0,0,1,0,0,0.999999940395355,0,0,1,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0
+             ,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,-7.28592203813605e-06,1.71539898019546e-06,-1,0,0,-1,0,0,-1,-7.28592203813605e-06
+             ,1.71539898019546e-06,-1,-9.93457160802791e-06,2.33899754675804e-06,-1,0,0,-1,0,0,-1,-0.26095187664032,0.965351819992065
+             ,0,-0.260953068733215,0.965351462364197,0,-0.166924759745598,0.985969543457031,0,-0.166924759745598,0.985969543457031
+             ,0,9.76279989117756e-06,-2.33899754675804e-06,1,7.23682114767144e-06,-1.71539863913495e-06,0.999999940395355
+             ,-5.95330561736773e-07,0,1,-9.07589139842457e-07,0,1,7.23682114767144e-06,-1.71539863913495e-06,0.999999940395355
+             ,0,0,1,0,0,1,-5.95330561736773e-07,0,1,1,0,0,1,0,0,1,0,0,0.999999940395355,0,0,0.999999940395355,0,0,0.999999940395355
+             ,0,0,0.999999940395355,0,0,0.999999940395355,0,0,0.999999940395355,0,0,0.999999940395355,0,0,1,0,0,0.999999940395355
+             ,0,0
+		}
+		LayerElementUV: 0 {
+			Version: 101
+			Name: "map1"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "IndexToDirect"
+			UV: 0.845682621002197,0.991436362266541,0.845680594444275,0.681666970252991,0.649017512798309,0.754982948303223,0.628587543964386
+             ,0.754982948303223,0.845681965351105,0.903722524642944,0.845682919025421,0.895505428314209,0.795918643474579
+             ,0.928115487098694,0.816154897212982,0.911761403083801,0.944832623004913,0.961873769760132,0.793862044811249
+             ,0.755112051963806,0.944830596446991,0.68166708946228,0.944833397865295,0.991436302661896,0.62858772277832,0.834689736366272
+             ,0.815238475799561,0.834683239459991,0.794809520244598,0.834815800189972,0.649017512798309,0.834689736366272
+             ,0.845679819583893,0.694805979728699,0.696979701519012,0.754982888698578,0.696979880332947,0.834689736366272
+             ,0.845681965351105,0.879217267036438,0.748266816139221,0.954381048679352,0.746849119663239,0.83512681722641,0.745901703834534
+             ,0.755423128604889,0.944830715656281,0.694806098937988,0.845679819583893,0.707944929599762,0.744941890239716
+             ,0.754982888698578,0.74494206905365,0.834689617156982,0.845681607723236,0.864158034324646,0.700542271137238,0.974531233310699
+             ,0.698888778686523,0.835437834262848,0.697941422462463,0.755734145641327,0.944830298423767,0.707944929599762
+             ,0.845680475234985,0.721083879470825,0.792904257774353,0.754982888698578,0.792904257774353,0.834689617156982
+             ,0.845680952072144,0.850359439849854,0.652716934680939,0.986207187175751,0.650928318500519,0.835748851299286
+             ,0.649980843067169,0.75604522228241,0.944830775260925,0.721083879470825,0.845680475234985,0.72765326499939,0.845680296421051
+             ,0.757215738296509,0.625053226947784,0.676497042179108,0.944830656051636,0.757215857505798,0.944831311702728
+             ,0.786778450012207,0.944831967353821,0.843696713447571,0.816885590553284,0.98815256357193,0.845680952072144,0.786778390407562
+             ,0.816885411739349,0.834689736366272,0.816885352134705,0.754982948303223,0.845681607723236,0.843696594238281
+             ,0.626948237419128,0.835904359817505,0.628772437572479,0.989361345767975,0.626000702381134,0.756200671195984
+             ,0.944830775260925,0.72765326499939,0.816885232925415,0.675276219844818,0.649033427238464,0.676341533660889,0.944831967353821
+             ,0.850359320640564,0.792904376983643,0.98515373468399,0.792904078960419,0.675276219844818,0.696993947029114,0.676030576229095
+             ,0.944831967353821,0.864158034324646,0.74494206905365,0.973788380622864,0.744941830635071,0.675276279449463,0.744954228401184
+             ,0.675719439983368,0.944831967353821,0.879217267036438,0.696979880332947,0.953948497772217,0.696979701519012
+             ,0.675276160240173,0.792914628982544,0.675408542156219,0.944831967353821,0.895505428314209,0.649017512798309
+             ,0.92799299955368,0.64901739358902,0.675276398658752,0.944832563400269,0.932311296463013,0.8142911195755,0.754979610443115
+             ,0.845681965351105,0.932311296463013,0.62858772277832,0.911770761013031,0.813343584537506,0.675275981426239,0.84568202495575
+             ,0.961873769760132,0.944831967353821,0.903722405433655,0.628587543964386,0.675276279449463,0.944830298423767
+             ,0.676070392131805,0.845680415630341,0.67607045173645
+			UVIndex: 79,71,2,3,4,5,69,78,73,9,68,76,80,10,1,81,11,0,77,8,8,77,74,72,13,14,9,73,3,2,15,12,72,74,4,78,7,6,14,13,12,15
+             ,70,75,2,71,67,17,15,2,17,18,70,15,18,66,69,5,19,65,14,6,20,21,9,14,21,22,68,9,22,64,1,10,23,16,17,67,63,25,18
+             ,17,25,26,66,18,26,62,65,19,27,61,21,20,28,29,22,21,29,30,64,22,30,60,16,23,31,24,25,63,59,33,26,25,33,34,62
+             ,26,34,58,61,27,35,57,29,28,36,37,30,29,37,38,60,30,38,56,24,31,39,32,33,59,55,49,32,39,54,40,56,38,53,42,38
+             ,37,51,53,37,36,52,51,57,35,50,45,58,34,48,46,34,33,49,48,43,44,47,41,45,50,47,44,40,54,43,41
+		}
+		LayerElementMaterial: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "AllSame"
+			ReferenceInformationType: "IndexToDirect"
+			Materials: 0
+		}
+		LayerElementTexture: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "AllSame"
+			ReferenceInformationType: "IndexToDirect"
+			BlendMode: "Normal"
+			TextureAlpha: 1
+			TextureId: 0
+		}
+		Layer: 0 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementNormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementMaterial"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementTexture"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 0
+			}
+		}
+		NodeAttributeName: "Geometry::Door_right_ncl1_1"
+	}
+	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+		Type: "UserData"
+		Version: 100
+		MetaData:  {
+			Version: 100
+			Title: ""
+			Subject: ""
+			Author: ""
+			Keywords: ""
+			Revision: ""
+			Comment: ""
+		}
+		Properties60:  {
+			Property: "DocumentUrl", "KString", "", "C:\Users\yuuji\Downloads\Door_right.fbx"
+			Property: "SrcDocumentUrl", "KString", "", "C:\Users\yuuji\Downloads\Door_right.fbx"
+			Property: "Original", "Compound", ""
+			Property: "Original|ApplicationVendor", "KString", "", "Autodesk"
+			Property: "Original|ApplicationName", "KString", "", "Maya"
+			Property: "Original|ApplicationVersion", "KString", "", "2026"
+			Property: "Original|DateTime_GMT", "DateTime", "", "14/06/2026 06:20:37.217"
+			Property: "Original|FileName", "KString", "", "C:\Users\yuuji\Downloads\Door_right.fbx"
+			Property: "LastSaved", "Compound", ""
+			Property: "LastSaved|ApplicationVendor", "KString", "", "Autodesk"
+			Property: "LastSaved|ApplicationName", "KString", "", "Maya"
+			Property: "LastSaved|ApplicationVersion", "KString", "", "2026"
+			Property: "LastSaved|DateTime_GMT", "DateTime", "", "14/06/2026 06:20:37.217"
+			Property: "Original|ApplicationActiveProject", "KString", "", "C:\Users\yuuji\Downloads"
+			Property: "Original|ApplicationNativeFile", "KString", "", "Y:\3d\3d\6_KohJinSong_ASG1whitebox.ma"
+		}
+	}
+	Material: "Material::lambert8", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties60:  {
+			Property: "ShadingModel", "KString", "", "Lambert"
+			Property: "MultiLayer", "bool", "",0
+			Property: "EmissiveColor", "Color", "A",0,0,0
+			Property: "EmissiveFactor", "Number", "A",1
+			Property: "AmbientColor", "Color", "A",0,0,0
+			Property: "AmbientFactor", "Number", "A",1
+			Property: "DiffuseColor", "Color", "A",1,1,1
+			Property: "DiffuseFactor", "Number", "A",0.800000011920929
+			Property: "Bump", "Vector3D", "",0,0,0
+			Property: "NormalMap", "Vector3D", "",0,0,0
+			Property: "BumpFactor", "double", "",1
+			Property: "TransparentColor", "Color", "A",0,0,0
+			Property: "TransparencyFactor", "Number", "A",1
+			Property: "DisplacementColor", "ColorRGB", "",0,0,0
+			Property: "DisplacementFactor", "double", "",1
+			Property: "VectorDisplacementColor", "ColorRGB", "",0,0,0
+			Property: "VectorDisplacementFactor", "double", "",1
+			Property: "Emissive", "Vector3D", "",0,0,0
+			Property: "Ambient", "Vector3D", "",0,0,0
+			Property: "Diffuse", "Vector3D", "",0.800000011920929,0.800000011920929,0.800000011920929
+			Property: "Opacity", "double", "",1
+		}
+	}
+	Video: "Video::file3", "Clip" {
+		Type: "Clip"
+		Properties60:  {
+			Property: "Path", "KString", "", "C:/Users/yuuji/Downloads/CLWK/sourceimages/ASG1/V2/texture_plane_lambert7_AlbedoTransparency.1001.png"
+             
+			Property: "RelPath", "KString", "", "CLWK\sourceimages\ASG1\V2\texture_plane_lambert7_AlbedoTransparency.1001.png"
+			Property: "Color", "ColorRGB", "",0.8,0.8,0.8
+			Property: "ClipIn", "KTime", "",0
+			Property: "ClipOut", "KTime", "",0
+			Property: "Offset", "KTime", "",0
+			Property: "PlaySpeed", "double", "",0
+			Property: "FreeRunning", "bool", "",0
+			Property: "Loop", "bool", "",0
+			Property: "Mute", "bool", "",0
+			Property: "AccessMode", "enum", "",0
+			Property: "ImageSequence", "bool", "",0
+			Property: "ImageSequenceOffset", "int", "",0
+			Property: "FrameRate", "double", "",0
+			Property: "LastFrame", "int", "",0
+			Property: "Width", "int", "",0
+			Property: "Height", "int", "",0
+			Property: "StartFrame", "int", "",0
+			Property: "StopFrame", "int", "",0
+			Property: "InterlaceMode", "enum", "",0
+		}
+		UseMipMap: 0
+		Filename: "C:/Users/yuuji/Downloads/CLWK/sourceimages/ASG1/V2/texture_plane_lambert7_AlbedoTransparency.1001.png"
+		RelativeFilename: "CLWK\sourceimages\ASG1\V2\texture_plane_lambert7_AlbedoTransparency.1001.png"
+	}
+	Texture: "Texture::file3", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::file3"
+		Properties60:  {
+			Property: "TextureTypeUse", "enum", "",0
+			Property: "Texture alpha", "Number", "A",1
+			Property: "CurrentMappingType", "enum", "",0
+			Property: "WrapModeU", "enum", "",0
+			Property: "WrapModeV", "enum", "",0
+			Property: "UVSwap", "bool", "",0
+			Property: "PremultiplyAlpha", "bool", "",1
+			Property: "Translation", "Vector", "A",0,0,0
+			Property: "Rotation", "Vector", "A",0,0,0
+			Property: "Scaling", "Vector", "A",1,1,1
+			Property: "TextureRotationPivot", "Vector3D", "",0,0,0
+			Property: "TextureScalingPivot", "Vector3D", "",0,0,0
+			Property: "CurrentTextureBlendMode", "enum", "",0
+			Property: "UVSet", "KString", "", "map1"
+			Property: "UseMaterial", "bool", "",1
+			Property: "UseMipMap", "bool", "",0
+		}
+		Media: "Video::file3"
+		FileName: "C:/Users/yuuji/Downloads/CLWK/sourceimages/ASG1/V2/texture_plane_lambert7_AlbedoTransparency.1001.png"
+		RelativeFilename: "CLWK\sourceimages\ASG1\V2\texture_plane_lambert7_AlbedoTransparency.1001.png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	GlobalSettings:  {
+		Version: 1000
+		Properties60:  {
+			Property: "UpAxis", "int", "",1
+			Property: "UpAxisSign", "int", "",1
+			Property: "FrontAxis", "int", "",2
+			Property: "FrontAxisSign", "int", "",1
+			Property: "CoordAxis", "int", "",0
+			Property: "CoordAxisSign", "int", "",1
+			Property: "OriginalUpAxis", "int", "",1
+			Property: "OriginalUpAxisSign", "int", "",1
+			Property: "UnitScaleFactor", "double", "",100
+			Property: "OriginalUnitScaleFactor", "double", "",1
+			Property: "AmbientColor", "ColorRGB", "",0,0,0
+			Property: "DefaultCamera", "KString", "", "Producer Perspective"
+			Property: "TimeMode", "enum", "",11
+			Property: "TimeProtocol", "enum", "",2
+			Property: "SnapOnFrameMode", "enum", "",0
+			Property: "TimeSpanStart", "KTime", "",1924423250
+			Property: "TimeSpanStop", "KTime", "",384884650000
+			Property: "CustomFrameRate", "double", "",-1
+		}
+	}
+}
+
+; Object connections
+;------------------------------------------------------------------
+
+Connections:  {
+	Connect: "OO", "Model::Door_right", "Model::Scene"
+	Connect: "OO", "Video::file3", "Texture::file3"
+	Connect: "OO", "Material::lambert8", "Model::Door_right"
+	Connect: "OO", "Texture::file3", "Model::Door_right"
+}
+;Takes and animation section
+;----------------------------------------------------
+
+Takes:  {
+	Current: "Take 001"
+	Take: "Take 001" {
+		FileName: "Take_001.tak"
+		LocalTime: 1924423250,230930790000
+		ReferenceTime: 1924423250,230930790000
+		
+		;Models animation
+		;----------------------------------------------------
+		
+		;Generic nodes animation
+		;----------------------------------------------------
+		
+		;Textures animation
+		;----------------------------------------------------
+		
+		;Materials animation
+		;----------------------------------------------------
+		
+		
+		;Constraints animation
+		;----------------------------------------------------
+	}
+}
+;Version 5 settings
+;------------------------------------------------------------------
+
+Version5:  {
+	AmbientRenderSettings:  {
+		Version: 101
+		AmbientLightColor: 0,0,0,1
+	}
+	FogOptions:  {
+		FlogEnable: 0
+		FogMode: 0
+		FogDensity: 0.002
+		FogStart: 0.3
+		FogEnd: 1000
+		FogColor: 1,1,1,1
+	}
+	Settings:  {
+		FrameRate: "24"
+		TimeFormat: 1
+		SnapOnFrames: 0
+		ReferenceTimeIndex: -1
+		TimeLineStartTime: 5880000
+		TimeLineStopTime: 1176000000
+	}
+	RendererSetting:  {
+		DefaultCamera: "Producer Perspective"
+		DefaultViewingMode: 0
+	}
+}
